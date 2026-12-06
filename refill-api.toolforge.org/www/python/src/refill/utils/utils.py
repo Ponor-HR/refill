@@ -62,4 +62,4 @@ class Utils:
             else:
                 return date.strftime(f).replace("%=d", str(date.day))
         else:
-            return f"{date.year}-{date.month:02}-{date.day:02}"
+            return "{}-{:02}-{:02}".format(date.year, date.month, date.day)
